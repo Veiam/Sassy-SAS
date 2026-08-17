@@ -1,0 +1,11 @@
+                                                 High Frequency Regions
+
+                                                   The FREQ Procedure
+
+                                               Cumulative    Cumulative
+Region               Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------------
+All Other Regions            4     33.33            4        33.33
+Intermountain                3     25.00            7        58.33
+Pacific West                 3     25.00           10        83.33
+Southeast                    2     16.67           12       100.00

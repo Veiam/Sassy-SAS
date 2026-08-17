@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_np_format_freq",
+  "source_file": "PT2/p204p01.sas",
+  "source_blob_sha": "268e5c949c37ae0f79de77e05907858190a5b7bb",
+  "source_commit": "6a5022c5a44885642d05ffd06c1ebd903164b726",
+  "notes": "PROC FORMAT + PROC FREQ with a custom $HIGHREG value format on PG2.NP_SUMMARY (park region codes). Original reads the table from a LIBNAME pointed at the course's local library; substituted with an inline DATALINES block of 12 region codes covering the three named codes (IM/PW/SE) plus several codes that fall into the format's OTHER range. PROC FORMAT and PROC FREQ steps unmodified."
+}

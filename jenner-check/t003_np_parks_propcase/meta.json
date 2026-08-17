@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_np_parks_propcase",
+  "source_file": "PT2/p201p01.sas",
+  "source_blob_sha": "365ebb7535371f7ec3d7d944919b66f49719a729",
+  "source_commit": "6a5022c5a44885642d05ffd06c1ebd903164b726",
+  "notes": "DATA step with PROPCASE/SUM/FORMAT on PG2.NP_FINAL (US national park visitor data). Original reads the table from a LIBNAME pointed at the course's local library; substituted with an inline DATALINES block of 8 rows covering all seven regions named in the lesson comments. The original exercise is a DATA step debugger walkthrough with no PROC step; a trailing PROC PRINT was added so the bundle produces visible output -- the DATA step logic itself (WHERE, PROPCASE, SUM, FORMAT, KEEP) is unmodified."
+}

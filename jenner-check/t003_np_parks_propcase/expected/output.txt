@@ -1,0 +1,11 @@
+
+       Region     ParkName  AvgMonthlyVisitors      Acres
+-------------  -----------  ------------------  ---------
+Alaska         Denali                    1,766  4,740,912
+Intermountain  Zion                      4,199    148,733
+Intermountain  Arches                    2,068     76,679
+Northeast      Acadia                    2,917     49,075
+PacificWest    Yosemite                  4,877    761,747
+Southeast      Everglades                1,910  1,508,538
+Intermountain  BryceCanyon               2,758     35,835
+

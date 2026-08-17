@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-17T08:58:00Z",
+  "_captured_run_id": "r_60ce215075de4d01b7bffacfa908f55f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote np_summary (12 rows, 1 columns).",
+    "NOTE: FORMAT $HIGHREG defined (4 ranges).",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

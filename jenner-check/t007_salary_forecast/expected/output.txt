@@ -1,0 +1,16 @@
+
+  Obs  TotalSalary   Department  Year
+-----  -----------  -----------  ----
+    1     $292,520  Engineering     1
+    2     $301,296  Engineering     2
+    3     $310,334  Engineering     3
+    4     $123,600  Logistics       1
+    5     $127,308  Logistics       2
+    6     $131,127  Logistics       3
+    7     $126,690  Marketing       1
+    8     $130,491  Marketing       2
+    9     $134,405  Marketing       3
+   10     $164,800  Sales           1
+   11     $169,744  Sales           2
+   12     $174,836  Sales           3
+
