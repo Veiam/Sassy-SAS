@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_np_summary_stats",
+  "source_file": "PT1/p103p01.sas",
+  "source_blob_sha": "9ae0ec2af786739bf2c2825362d23fa9ab8cdc36",
+  "source_commit": "6a5022c5a44885642d05ffd06c1ebd903164b726",
+  "notes": "PROC PRINT/MEANS/UNIVARIATE/FREQ on PG1.NP_SUMMARY (national park visitor stats). Original reads the table from a LIBNAME pointed at the course's local library; substituted with an inline DATALINES block of 15 rows matching the columns the script references (Reg, Type, ParkName, DayVisits, TentCampers, RVCampers), including one intentionally lowercase 'park' Type value that mirrors the data-quality issue the original exercise asks students to notice. PROC steps otherwise unmodified."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_retirement_doloop",
+  "source_file": "PT2/p206p01.sas",
+  "source_blob_sha": "3053f5a7473b96d52fb4b8a1dd7c56612477a522",
+  "source_commit": "6a5022c5a44885642d05ffd06c1ebd903164b726",
+  "notes": "Nested iterative DO loops computing a compounding retirement balance. Fully self-contained -- no external library or data file, copied unmodified from the source script."
+}

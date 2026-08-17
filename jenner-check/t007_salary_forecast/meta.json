@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_salary_forecast",
+  "source_file": "Extras/2Practice2-3.sas",
+  "source_blob_sha": "400f5194c175188bc348a2be2b248c3b44918a1f",
+  "source_commit": "6a5022c5a44885642d05ffd06c1ebd903164b726",
+  "notes": "Two-part script: the SASHELP.HEART Dead/Alive split runs unmodified against the SASHELP data Jenner ships with. The salary forecast portion (PROC SORT, PROC MEANS with CLASS/OUTPUT, a retain-and-reset running total, a 3-year compounding forecast) reads CR.EMPLOYEE_CURRENT via a LIBNAME pointed at the course's local library; substituted with an inline DATALINES block of 10 employees across 4 departments. One dangling incomplete DATA step in the original ('data salary; set cr.employee_current;' with no RUN, immediately overwritten by the next DATA salary step) was dropped since it produced no output in the original either. Everything else is unmodified."
+}

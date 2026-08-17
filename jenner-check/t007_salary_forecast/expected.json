@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T08:58:00Z",
+  "_captured_run_id": "r_38a9345069e24582b79aef03d2ac756e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote dead (23 rows, 16 columns).",
+    "NOTE: Wrote alive (27 rows, 16 columns).",
+    "NOTE: Wrote employee_current (10 rows, 2 columns).",
+    "NOTE: PROC PRINT completed: 12 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

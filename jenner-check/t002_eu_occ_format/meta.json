@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_eu_occ_format",
+  "source_file": "PT1/p104p01.sas",
+  "source_blob_sha": "5462c1aaaac98d619e13e9990fdf02fedfa057c2",
+  "source_commit": "6a5022c5a44885642d05ffd06c1ebd903164b726",
+  "notes": "DATA step WHERE/FORMAT/DROP on PG1.EU_OCC (EU hotel/camping occupancy by YearMon). Original reads the table from a LIBNAME pointed at the course's local library; substituted with an inline DATALINES block of 11 rows spanning 2015-2017 so the WHERE 'like 2016%' filter has both matching and non-matching rows. DATA step and PROC PRINT otherwise unmodified."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_np_lodging_largest",
+  "source_file": "PT2/p203p01.sas",
+  "source_blob_sha": "107426116634bc5d264dfdfffb1f8febcefcc07e",
+  "source_commit": "6a5022c5a44885642d05ffd06c1ebd903164b726",
+  "notes": "LARGEST/MEAN/ROUND functions on PG2.NP_LODGING (annual camping-night counts by park, 2010-2017). Original reads the table from a LIBNAME pointed at the course's local library; substituted with an inline DATALINES block of 8 parks, including one all-zero row (DevilsTower) to exercise the 'if StayAvg > 0 then output' filter the same way the original data does. DATA step and PROC PRINT steps otherwise unmodified."
+}

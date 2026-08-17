@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-17T08:58:00Z",
+  "_captured_run_id": "r_831814d886444f3cbf421bd9e1aa80f8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote eu_occ (11 rows, 5 columns).",
+    "NOTE: Wrote EU_OCC2016 (7 rows, 4 columns).",
+    "NOTE: PROC PRINT completed: 7 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

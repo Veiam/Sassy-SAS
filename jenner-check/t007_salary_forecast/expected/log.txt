@@ -1,0 +1,47 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA dead alive
+
+NOTE: Multi-output DATA step splits stream into: dead alive
+
+NOTE: Read 50 rows from sashelp.heart.
+NOTE: Wrote dead (23 rows, 16 columns).
+NOTE: Wrote alive (27 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA employee_current
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote employee_current (10 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=employee_current
+
+NOTE: Read 10 rows from employee_current.
+NOTE: Wrote employeeCur (10 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset salary has 4 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA salary
+
+
+NOTE: Read 10 rows from employeeCur.
+NOTE: Wrote salary (4 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA salaryforecast
+
+
+NOTE: Read 4 rows from salary.
+NOTE: Wrote salaryforecast (12 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=salaryforecast
+
+NOTE: PROC PRINT completed: 12 observations printed, 3 variables
